@@ -4,16 +4,16 @@ A secure, RESTful task management backend built with **Python, FastAPI, PostgreS
 
 TaskFlow Pro provides user authentication, authorization, task management, database persistence, and API functionality through a well-structured backend architecture.
 
-<escape>
+# TaskFlow Pro
+
 [![Python](https://img.shields.io/badge/Python-3.14+-blue?logo=python)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi)](https://fastapi.tiangolo.com/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql)](https://www.postgresql.org/)
 [![Docker](https://img.shields.io/badge/Docker-Containerized-2496ED?logo=docker)](https://www.docker.com/)
-</escape>
 
-**Live Backend:** `https://taskflow-proo-01ee7.containers.snapdeploy.app`
+**Live Backend:** [TaskFlow Pro API](https://taskflow-proo-01ee7.containers.snapdeploy.app)
 
-**API Documentation:** `https://taskflow-proo-01ee7.containers.snapdeploy.app/docs`
+**API Documentation:** [Swagger UI](https://taskflow-proo-01ee7.containers.snapdeploy.app/docs)
 
 **Repository:** https://github.com/ahmed0-17/TaskFlow_Pro
 
